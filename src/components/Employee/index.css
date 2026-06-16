@@ -1,0 +1,131 @@
+.employee-form-container {
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  margin-top: 64px;
+  align-items: center;
+}
+
+.form-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.profile-section {
+  text-align: center;
+  height: 400px;
+  width: 100%;
+  background-image: url(https://res.cloudinary.com/dpvbaiyus/image/upload/v1718601335/Employee-detail_fxrj5x.webp);
+  background-size: cover;
+  color: #ffffff;
+}
+
+form {
+  flex: 1;
+  margin-right: 20px;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.input-icon {
+  margin-right: 10px;
+  width: 40px;
+  height: 28px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  margin-top: 20px;
+  margin-left: 12px;
+}
+
+.checkbox-input {
+  margin-right: 10px;
+}
+
+.register-button,
+.profile-button {
+  display: block;
+  width: 100px;
+  padding: 10px;
+  background-color: #0000ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 0 auto;
+}
+
+.button-hover:hover {
+  background-color: #00008b;
+}
+
+.image-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-container img {
+  max-width: 100%;
+  height: auto;
+}
+
+.profile-details {
+  padding: 80px;
+  padding-left: 448px;
+}
+
+.label {
+  font-weight: bold;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+@media (max-width: 768px) {
+  .form-content {
+    flex-direction: column;
+  }
+
+  .image-container {
+    margin-top: 20px;
+  }
+
+  .profile-section {
+    height: auto;
+    width: 100%;
+  }
+
+  .profile-details {
+    padding: 20px;
+    padding-left: 20px;
+  }
+}
